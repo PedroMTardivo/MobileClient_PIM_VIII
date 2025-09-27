@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PIM_VIII</string>
+    <string name="add_conteudo">Adicionar Conteúdo</string>
+    <string name="add_criador">Adicionar Criador</string>
+</resources>
